@@ -1,0 +1,11 @@
+{
+  "name": "Study Garden",
+  "short_name": "Study Garden",
+  "description": "Your personal study space",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f0e9",
+  "theme_color": "#f6f0e9",
+  "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]
+}
